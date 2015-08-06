@@ -1,6 +1,5 @@
 * [Coldbox Security](https://github.com/ColdBox/cbox-security/wiki/Coldbox-Security)
 	* [Introduction](https://github.com/ColdBox/cbox-security/wiki/Introduction)
-		* [Resources](https://github.com/ColdBox/cbox-security/wiki/Resources)
 		* [Features](https://github.com/ColdBox/cbox-security/wiki/Features)
 	* [How It Works?](https://github.com/ColdBox/cbox-security/wiki/How-it-Works)
 	* [Declaring the Interceptor](https://github.com/ColdBox/cbox-security/wiki/Declaring-the-Interceptor)
