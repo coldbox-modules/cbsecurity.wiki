@@ -1,1 +1,0 @@
-> **Covers up to version 3.7.0**
