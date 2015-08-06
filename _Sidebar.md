@@ -1,4 +1,4 @@
-* [Coldbox Security](https://github.com/ColdBox/cbox-security/wiki/Coldbox-Security)
+* [Home](https://github.com/ColdBox/cbox-security/wiki/)
 	* [Introduction](https://github.com/ColdBox/cbox-security/wiki/Introduction)
 		* [Features](https://github.com/ColdBox/cbox-security/wiki/Features)
 	* [How It Works?](https://github.com/ColdBox/cbox-security/wiki/How-it-Works)
