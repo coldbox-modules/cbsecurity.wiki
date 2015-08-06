@@ -8,12 +8,4 @@
 | validatorModel | string | false | --- | The model name of the security validator to use for custom validations. The interceptor will call *getModel()* with the name of this property to be retrieved via [WireBox](http://wiki.coldbox.org/wiki/WireBox.cfm) |
 | validatorIOC | string | false | --- | The bean name of the security validator to use for custom validations. The interceptor will ask the IoC plugin for the bean according to this property |
 
-```javascript
-interceptors = [
-	{class="coldbox.system.interceptors.SES"},
-	{class="coldbox.system.interceptors.Security", name="ApplicationSecurity", properties={
-		useRegex = true, rulesSource = "xml", validatorModel = "SecurityService"
-	}}
-];
-```
 
