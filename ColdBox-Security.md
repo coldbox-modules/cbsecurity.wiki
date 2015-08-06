@@ -1,6 +1,6 @@
 #WELCOME TO THE COLDBOX SECURITY MODULE
 
-This module will provide your application with a security rule engine. For more information visit the documentation here: http://wiki.coldbox.org/wiki/Security.cfm
+This module will provide your application with a security rule engine.
 
 ##LICENSE
 Apache License, Version 2.0.
@@ -8,7 +8,6 @@ Apache License, Version 2.0.
 ##IMPORTANT LINKS
 - https://github.com/ColdBox/cbox-security
 - http://www.coldbox.org/forgebox/view/cbsecurity
-- http://wiki.coldbox.org/wiki/Security.cfm
 
 ##SYSTEM REQUIREMENTS
 - Lucee 4.5+
