@@ -1,3 +1,4 @@
+# ColdBox Security Module
 This module will provide your application with a security rule engine.
 
 ##LICENSE
