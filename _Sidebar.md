@@ -17,4 +17,3 @@
 	* [_securedURL key](https://github.com/ColdBox/cbox-security/wiki/_securedURL-key)
 	* [Default Security](https://github.com/ColdBox/cbox-security/wiki/Default-Security)
 	* [Custom Security: Validator Object](https://github.com/ColdBox/cbox-security/wiki/Custom-Security-Validator-Object)
-	* [Conclusion](https://github.com/ColdBox/cbox-security/wiki/Conclusion)
