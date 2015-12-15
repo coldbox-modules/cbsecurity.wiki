@@ -26,4 +26,4 @@ This probably means that I am doing my own security validation and apart from ha
 
 <redirect>user.login</redirect>
 
-Then if it does not validate it will use this redirect element to relocate via setNextEvent()
+Then if it does not validate it will use this redirect element to relocate via `setNextEvent()``
