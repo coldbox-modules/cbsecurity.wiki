@@ -2,7 +2,6 @@
 	* [Introduction](https://github.com/ColdBox/cbox-security/wiki/Introduction)
 	* [How It Works?](https://github.com/ColdBox/cbox-security/wiki/How-it-Works)
 	* [Declaring the Interceptor](https://github.com/ColdBox/cbox-security/wiki/Declaring-the-Interceptor)
-		* [Properties](https://github.com/ColdBox/cbox-security/wiki/Properties)
 		* [XML Properties](https://github.com/ColdBox/cbox-security/wiki/XML-Properties)
 		* [JSON Properties](https://github.com/ColdBox/cbox-security/wiki/JSON-Properties)
 		* [DB Properties](https://github.com/ColdBox/cbox-security/wiki/DB-Properties)
