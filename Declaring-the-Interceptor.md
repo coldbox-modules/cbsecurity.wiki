@@ -1,14 +1,14 @@
-In order to enable ColdBox security you must register the interceptor in your parent or other module configuration's `interceptors` section:
+In order to enable ColdBox security you must register the Security interceptor in your parent or other module configuration's `interceptors` section:
 
 ```javascript
 interceptors = [
-	{ 
-		class 		= "cbSecurity.interceptors.Security", 
-		name 		= "ApplicationSecurity", 
-		properties 	= {
-			// Security properties go here.
-		}
-	}
+    { 
+        class       = "cbSecurity.interceptors.Security", 
+        name        = "ApplicationSecurity", 
+        properties  = {
+            // Security properties go here.
+        }
+    }
 ];
 ```
 
