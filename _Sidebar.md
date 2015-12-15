@@ -6,7 +6,7 @@
 		* [JSON Properties](https://github.com/ColdBox/cbox-security/wiki/JSON-Properties)
 		* [DB Properties](https://github.com/ColdBox/cbox-security/wiki/DB-Properties)
 		* [Model Properties](https://github.com/ColdBox/cbox-security/wiki/Model-Properties)
-		* [ICO Properties](https://github.com/ColdBox/cbox-security/wiki/IOC-Properties)
+		* [IoC Properties](https://github.com/ColdBox/cbox-security/wiki/IOC-Properties)
 		* [OCM Properties](https://github.com/ColdBox/cbox-security/wiki/OCM-Properties)
 	* [Security Rules](https://github.com/ColdBox/cbox-security/wiki/Security-Rules)
 		* [Sample JSON Rules](https://github.com/ColdBox/cbox-security/wiki/Sample-JSON-Rules)
