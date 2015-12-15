@@ -23,4 +23,4 @@ No permissions
 ```javascript
 <redirect>user.pay</redirect>
 ```
-Then if it does not validate it will use this redirect element to relocate via setNextEvent()
+Then if it does not validate it will use this redirect element to relocate via `setNextEvent()`
