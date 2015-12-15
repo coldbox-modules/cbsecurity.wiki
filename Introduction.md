@@ -11,6 +11,20 @@ The default security is based on what ColdFusion gives you for basic security us
 
 The second method of authentication is based on your custom security logic. You will be able to register a validation object with the module. Once a rule is matched, the module will call your validation object, send in the rule and ask if the user can access it or not. It will be up to your logic to determine if the rule is satisfied or not.
 
+## Features
+* Secures incoming events and URIs
+* If enabled, secure internal event executions via `preEvent()` interceptions
+* Security rules can existe in: 
+    - XML File
+    - JSON File
+    - Database
+    - Model/WireBox Object
+    - IoC Module    
+    - ColdBox Cache (Placing a query of rules into the cache)
+* The rules can be configured to use regular expressions or simple snippets
+* Can use ColdFusion authentication security 
+* Can Use your own Security Validation by creating a security validation object.
+
 ## Resources
 
 * `cflogin` - http://help.adobe.com/en_US/ColdFusion/9.0/CFMLRef/WSc3ff6d0ea77859461172e0811cbec22c24-7db9.html
