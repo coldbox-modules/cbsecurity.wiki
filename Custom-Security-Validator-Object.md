@@ -6,7 +6,7 @@ boolean userValidator( rule:struct, controller:coldbox.system.web.Controller )
 
 This function must return a `boolean` variable and it must validate a user according to the rule that just ran by testing the fields that get sent in as a rule. Where this method exists is up to you. It will also receive a reference to the current ColdBox controller. You can use the controller to call other plugins, persist keys, or anything you like (please see the controller API). The important note here is that the rule structure contains all the elements/columns you defined in your xml or query. Below is a real life example:
 
-```javascript
+```cfml
 <---  User Validator for security --->
 <cffunction name="userValidator" access="public" returntype="boolean" output="false" hint="Verifies that the user is in any permission">
     <---************************************************************** --->
