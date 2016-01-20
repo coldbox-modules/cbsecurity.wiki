@@ -54,20 +54,18 @@ Or, in `cfscript`:
  */
 public boolean function userValidator( required struct rule, required any controller ) {
     // Local call to get the user object from the session
-    var oUser = getUserSession();
-    // The permission I am checking
-    var thisPermission = "";
+    var user = getUserSession();
 
     // Authorized Check, if true, then see if user is valid. This column is an additional column in my query
-    if ( arguments.rule['authorize_check'] and oUser.getisAuthorized() ) {
+    if ( arguments.rule['authorize_check'] and user.getIsAuthorized() ) {
         return true;
     }
     
     // Loop Over Permissions to see if my user is in any of them.
     var permissionsArray = ListToArray(arguments.rule['permissions']);
-    for (var thisPermission in permissionsArray) {
+    for (var permission in permissionsArray) {
         // My user object has a method called check permission that I call with a permission to validate
-        if ( oUser.checkPermission( thisPermission ) ) {
+        if ( user.checkPermission( permission ) ) {
             // This permission existed, I only need one to match as per my business logic, so let's return and move on
             return true;
         }
