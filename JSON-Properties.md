@@ -2,7 +2,7 @@ The following are properties used when the source of the rules is json
 
 | Property | Type | Required | Default | Description |
 | --- | --- | --- | --- | --- |
-| `rulesfile` | string | true if rulesSource = JSON | --- | The location of the security rules xml file |
+| `rulesfile` | string | true if rulesSource = JSON | --- | The location of the security rules json file |
 
 ```javascript
 interceptors = [
