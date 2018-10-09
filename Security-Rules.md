@@ -1,4 +1,4 @@
-Now that we have seen all the properties of this module, how to configure it and declare it, let's look at how the rules work. All the security rules follows the following format (However, you can append as many columns as you like for your own custom validations and the interceptor will register all the columns you pass to it:
+Now that we have seen all the properties of this module, how to configure it and declare it, let's look at how the rules work. All the security rules follows the following format, however, you can append as many columns as you like for your own custom validations and the interceptor will register all the columns you pass to it:
 
 | Property | Type | Description |
 | --- | --- | --- | --- | --- |
@@ -12,7 +12,7 @@ Now that we have seen all the properties of this module, how to configure it and
 You might be asking, why is the element permissions here, if the default ColdFusion security doesn't work with permissions but with roles. Well, in anticipation to customizations and permissions based systems, the permissions element exists. Its there already if you need to use it. However, the default interceptor security does not use it, just the roles element. A few guidelines:
 
 * Test your regular expressions (http://gskinner.com/blog/archives/2008/03/regexr_free_onl.html)
-* Determine if you want to secure the icoming URL or event
+* Determine if you want to secure the incoming URL or event
 * Order of declaration of the rules is important as they are fired in order
 * Test your `whitelist` events, if not you might be producing endless loops of security redirections
 * Make sure implicit events are whitelisted if you are securing the entire application events
