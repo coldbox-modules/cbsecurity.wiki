@@ -14,7 +14,7 @@ The second method of authentication is based on your custom security logic. You 
 ## Features
 * Secures incoming events and URIs
 * If enabled, secure internal event executions via `preEvent()` interceptions
-* Security rules can existe in: 
+* Security rules can exist in: 
     - XML File
     - JSON File
     - Database
