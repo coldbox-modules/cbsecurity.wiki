@@ -3,7 +3,7 @@ The third rule has the following elements:
 ```javascript
 <match>URL</match>
 ```
-So it will match the icoming URL pattern after the domain name and application location.
+So it will match the incoming URL pattern after the domain name and application location.
 ```javascript
 <whitelist></whitelist>
 ```
