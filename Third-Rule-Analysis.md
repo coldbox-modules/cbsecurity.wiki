@@ -1,4 +1,4 @@
-The second rule has the following elements:
+The third rule has the following elements:
 
 ```javascript
 <match>URL</match>
